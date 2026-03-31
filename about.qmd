@@ -1,0 +1,24 @@
+---
+title: "Acerca de"
+---
+
+## Sobre este proyecto
+
+Este articulo explora la interseccion entre cibernetica, teoria de la complejidad y computacion, utilizando automatas celulares como modelo experimental.
+
+## Autor
+
+**Omar Alvarado Luna**
+
+Investigador interesado en sistemas complejos, cibernetica y los limites fundamentales de la computacion.
+
+## Contacto
+
+- GitHub: [omaralvaradoluna](https://github.com/omaralvaradoluna)
+- Medium: [@alonsoluna](https://medium.com/@alonsoluna)
+
+## Herramientas utilizadas
+
+- [Wolfram Language](https://www.wolfram.com/language/) para simulaciones
+- [Quarto](https://quarto.org/) para publicacion
+- [GitHub Pages](https://pages.github.com/) para hosting

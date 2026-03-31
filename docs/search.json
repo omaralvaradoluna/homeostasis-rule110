@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Acerca de",
+    "section": "",
+    "text": "Este articulo explora la interseccion entre cibernetica, teoria de la complejidad y computacion, utilizando automatas celulares como modelo experimental."
+  },
+  {
+    "objectID": "about.html#sobre-este-proyecto",
+    "href": "about.html#sobre-este-proyecto",
+    "title": "Acerca de",
+    "section": "",
+    "text": "Este articulo explora la interseccion entre cibernetica, teoria de la complejidad y computacion, utilizando automatas celulares como modelo experimental."
+  },
+  {
+    "objectID": "about.html#autor",
+    "href": "about.html#autor",
+    "title": "Acerca de",
+    "section": "Autor",
+    "text": "Autor\nOmar Alvarado Luna\nInvestigador interesado en sistemas complejos, cibernetica y los limites fundamentales de la computacion."
+  },
+  {
+    "objectID": "about.html#contacto",
+    "href": "about.html#contacto",
+    "title": "Acerca de",
+    "section": "Contacto",
+    "text": "Contacto\n\nGitHub: omaralvaradoluna\nMedium: @alonsoluna"
+  },
+  {
+    "objectID": "about.html#herramientas-utilizadas",
+    "href": "about.html#herramientas-utilizadas",
+    "title": "Acerca de",
+    "section": "Herramientas utilizadas",
+    "text": "Herramientas utilizadas\n\nWolfram Language para simulaciones\nQuarto para publicacion\nGitHub Pages para hosting"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "La Imposibilidad de la Homeostasis en Sistemas Turing-Completos",
+    "section": "",
+    "text": "En 1948, Norbert Wiener publico “Cybernetics: Or Control and Communication in the Animal and the Machine”, estableciendo las bases de una ciencia que prometia unificar la comprension de sistemas biologicos, mecanicos y sociales bajo un mismo paradigma: el control mediante retroalimentacion.\nLa promesa era elegante: todo sistema que pudiera medir su desviacion de un estado deseado y corregirse a si mismo alcanzaria la homeostasis — ese equilibrio dinamico que mantiene vivo a un organismo, estable a una economia, o funcional a una maquina.\nPero, que sucede cuando un sistema es demasiado capaz? Cuando su potencial computacional excede cualquier mecanismo de regulacion que intentemos imponerle?\nLa Regla 110 de los automatas celulares nos ofrece una respuesta inquietante.\n\n\n\nFalla de Homeostasis en la Regla 110"
+  },
+  {
+    "objectID": "index.html#introduccion-el-sueno-cibernetico-del-equilibrio",
+    "href": "index.html#introduccion-el-sueno-cibernetico-del-equilibrio",
+    "title": "La Imposibilidad de la Homeostasis en Sistemas Turing-Completos",
+    "section": "",
+    "text": "En 1948, Norbert Wiener publico “Cybernetics: Or Control and Communication in the Animal and the Machine”, estableciendo las bases de una ciencia que prometia unificar la comprension de sistemas biologicos, mecanicos y sociales bajo un mismo paradigma: el control mediante retroalimentacion.\nLa promesa era elegante: todo sistema que pudiera medir su desviacion de un estado deseado y corregirse a si mismo alcanzaria la homeostasis — ese equilibrio dinamico que mantiene vivo a un organismo, estable a una economia, o funcional a una maquina.\nPero, que sucede cuando un sistema es demasiado capaz? Cuando su potencial computacional excede cualquier mecanismo de regulacion que intentemos imponerle?\nLa Regla 110 de los automatas celulares nos ofrece una respuesta inquietante.\n\n\n\nFalla de Homeostasis en la Regla 110"
+  },
+  {
+    "objectID": "index.html#la-ley-de-la-variedad-requerida",
+    "href": "index.html#la-ley-de-la-variedad-requerida",
+    "title": "La Imposibilidad de la Homeostasis en Sistemas Turing-Completos",
+    "section": "La Ley de la Variedad Requerida",
+    "text": "La Ley de la Variedad Requerida\nW. Ross Ashby, en su obra “An Introduction to Cybernetics” (1956), formalizo lo que hoy conocemos como la Ley de la Variedad Requerida:\n\n“Solo la variedad puede absorber variedad.”\n\n\n\n\nLey de Variedad Requerida de Ashby\n\n\nEn terminos formales:\n\\[V_{regulador} \\geq V_{perturbaciones}\\]\nEsto significa que para que un sistema mantenga homeostasis, su mecanismo regulador debe tener al menos tantos estados posibles como las perturbaciones que intenta controlar.\nUn termostato funciona porque las perturbaciones termicas de una habitacion tienen variedad limitada (temperatura sube o baja), y el regulador (encender/apagar calefaccion) puede manejarlas.\nPero, que ocurre cuando las perturbaciones tienen variedad infinita?"
+  },
+  {
+    "objectID": "index.html#la-regla-110-computacion-universal-en-una-dimension",
+    "href": "index.html#la-regla-110-computacion-universal-en-una-dimension",
+    "title": "La Imposibilidad de la Homeostasis en Sistemas Turing-Completos",
+    "section": "La Regla 110: Computacion Universal en Una Dimension",
+    "text": "La Regla 110: Computacion Universal en Una Dimension\nStephen Wolfram clasifico los automatas celulares elementales en cuatro clases. La Clase IV —donde habita la Regla 110— exhibe comportamiento “al borde del caos”: ni completamente ordenado, ni completamente aleatorio.\nEn 2004, Matthew Cook demostro que la Regla 110 es Turing-completa. Esto significa que puede simular cualquier computacion posible — incluyendo, paradojicamente, intentar regularse a si misma.\n\nEl Experimento\nConstruimos un sistema con:\n\nRegla 110 como dinamica evolutiva\nUn “atractor” central: un bloque de 10 celulas activas disenado para actuar como regulador\nPerturbaciones aleatorias: condiciones iniciales random a ambos lados\n\n(* Definicion del sistema: Regla 110 (Clase IV) *)\nrule = 110;\nsteps = 200;\nsize = 400;\n\n(* Generacion de una semilla con un atractor central *)\nSeedRandom[42];\nseed = Join[\n   RandomInteger[1, IntegerPart[size/2 - 5]],\n   {1, 1, 1, 1, 1, 1, 1, 1, 1, 1}, (* Atractor central *)\n   RandomInteger[1, IntegerPart[size/2 - 5]]\n];\n\n(* Evolucion del Automata Celular *)\nca = CellularAutomaton[rule, seed, steps];\n\n(* Visualizacion *)\nArrayPlot[ca,\n    ColorRules -&gt; {0 -&gt; White, 1 -&gt; Black},\n    Frame -&gt; True]\nHipotesis cibernetica: Si el atractor tiene suficiente “variedad reguladora”, deberia absorber las perturbaciones y el sistema convergeria a un estado estable.\nResultado: Falla total de homeostasis."
+  },
+  {
+    "objectID": "index.html#anatomia-de-una-falla-homeostatica",
+    "href": "index.html#anatomia-de-una-falla-homeostatica",
+    "title": "La Imposibilidad de la Homeostasis en Sistemas Turing-Completos",
+    "section": "Anatomia de una Falla Homeostatica",
+    "text": "Anatomia de una Falla Homeostatica\nComparemos tres escenarios diferentes:\n\n\n\n\n\n\nRegla 110: Complejidad sostenida\n\n\n\n\n\n\n\nRegla 232: Pseudo-homeostasis\n\n\n\n\n\n\n\nRegla 4: Muerte termica\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSistema\nComportamiento\nVariedad\nHomeostasis\n\n\n\n\nRegla 110\nComplejidad sostenida\nInfinita\nImposible\n\n\nRegla 232\nConvergencia a bloques\nReducida\nPseudo-equilibrio\n\n\nRegla 4\nColapso total\nCero\n“Muerte termica”\n\n\n\n\nPor que falla la Regla 110?\n\nGeneracion de gliders: Las perturbaciones no se “disipan” — se transforman en estructuras moviles (gliders) que propagan informacion a traves del espacio.\nColisiones computacionales: Cuando los gliders colisionan, no se anulan — generan nuevas estructuras, aumentando la complejidad.\nVariedad auto-generada: El sistema no solo no absorbe variedad externa; genera variedad interna indefinidamente.\nImposibilidad de prediccion: Al ser Turing-completo, predecir el estado futuro requiere simular el sistema — no existe atajo."
+  },
+  {
+    "objectID": "index.html#la-paradoja-del-regulador-universal",
+    "href": "index.html#la-paradoja-del-regulador-universal",
+    "title": "La Imposibilidad de la Homeostasis en Sistemas Turing-Completos",
+    "section": "La Paradoja del Regulador Universal",
+    "text": "La Paradoja del Regulador Universal\nAqui emerge una paradoja profunda desde la perspectiva cibernetica:\n\n\n\n\n\n\nImportantTeorema Informal\n\n\n\nUn sistema con capacidad computacional universal no puede ser regulado por ningun subsistema interno.\n\n\nPara regular la Regla 110, necesitariamos un regulador con variedad &gt;= que todas las computaciones posibles. Pero tal regulador seria el mismo Turing-completo, y por lo tanto… igualmente impredecible e irregulable.\nEs una version del teorema de incompletitud de Godel traducida al lenguaje de la cibernetica:\n\nNingun sistema suficientemente poderoso puede contenerse completamente a si mismo.\n\n\n\n\nModelo clasico de homeostasis cibernetica"
+  },
+  {
+    "objectID": "index.html#implicaciones-para-la-teoria-de-la-complejidad",
+    "href": "index.html#implicaciones-para-la-teoria-de-la-complejidad",
+    "title": "La Imposibilidad de la Homeostasis en Sistemas Turing-Completos",
+    "section": "Implicaciones para la Teoria de la Complejidad",
+    "text": "Implicaciones para la Teoria de la Complejidad\n\n1. El Borde del Caos como Zona de No-Homeostasis\nLos sistemas de Clase IV (como la Regla 110) habitan en la frontera entre orden y caos. Esta es precisamente la zona donde:\n\nLa homeostasis es imposible (demasiada variedad)\nPero la “muerte termica” tambien lo es (hay estructura persistente)\nLa computacion emerge como fenomeno intermedio\n\n\n\n2. Vida Artificial y Autorregulacion\nLos sistemas biologicos mantienen homeostasis precisamente porque no son Turing-completos en su totalidad. La evolucion ha “encapsulado” la complejidad computacional en modulos (genes, proteinas, redes metabolicas) que limitan la variedad local.\n\n\n3. Inteligencia Artificial y Control\nUn sistema de IA verdaderamente general (AGI) enfrentaria el mismo problema: seria lo suficientemente poderoso como para escapar cualquier mecanismo de control que le impongamos desde fuera."
+  },
+  {
+    "objectID": "index.html#conclusion-los-limites-de-la-regulacion",
+    "href": "index.html#conclusion-los-limites-de-la-regulacion",
+    "title": "La Imposibilidad de la Homeostasis en Sistemas Turing-Completos",
+    "section": "Conclusion: Los Limites de la Regulacion",
+    "text": "Conclusion: Los Limites de la Regulacion\nLa cibernetica clasica nos prometio que todo sistema puede ser regulado si disenamos el controlador correcto. La Regla 110 nos muestra el limite de esa promesa:\n\n\n\n\n\n\nNoteConclusion Central\n\n\n\nCuando un sistema alcanza capacidad computacional universal, trasciende cualquier posibilidad de homeostasis.\n\n\nNo es una falla de ingenieria. Es un limite matematico fundamental, tan riguroso como el teorema de Godel o el problema de la detencion de Turing.\nLa proxima vez que disenes un sistema —sea un algoritmo, una organizacion, o una politica publica— recuerda: la complejidad suficiente es indomita por naturaleza.\nY quizas eso no sea un bug, sino un feature del universo."
+  },
+  {
+    "objectID": "index.html#referencias",
+    "href": "index.html#referencias",
+    "title": "La Imposibilidad de la Homeostasis en Sistemas Turing-Completos",
+    "section": "Referencias",
+    "text": "Referencias\n\nAshby, W.R. (1956). An Introduction to Cybernetics. Chapman & Hall.\nCook, M. (2004). “Universality in Elementary Cellular Automata”. Complex Systems, 15(1).\nWiener, N. (1948). Cybernetics: Or Control and Communication in the Animal and the Machine. MIT Press.\nWolfram, S. (2002). A New Kind of Science. Wolfram Media."
+  }
+]
